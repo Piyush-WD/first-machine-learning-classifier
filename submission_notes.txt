@@ -1,0 +1,41 @@
+PROJECT 04 - FIRST MACHINE LEARNING CLASSIFIER
+
+GitHub repository: [PASTE YOUR GITHUB REPOSITORY LINK HERE]
+Notebook: project04_titanic_classifier.ipynb
+
+
+PROJECT SUMMARY
+This project uses a Decision Tree classifier to predict whether a Titanic passenger survived. The input features are passenger class, sex, age, and fare. The target is survived.
+
+
+METHOD
+- Loaded the Titanic dataset and selected the required columns.
+- Removed rows with missing values for the selected columns.
+- Encoded sex as 0/1.
+- Split the dataset into training and testing sets using an 80/20 split, random_state=42, and stratification.
+- Compared the model with a majority-class baseline.
+- Trained a DecisionTreeClassifier with max_depth=4 and random_state=42.
+- Evaluated the model on the held-out test set using accuracy and a confusion matrix.
+- Compared training and testing accuracy for tree depths 1 through 12 to observe overfitting.
+- Reviewed feature importances.
+
+
+RESULTS
+After running the notebook, fill in these values from the output:
+Baseline accuracy: [FILL IN]
+Decision Tree test accuracy: [FILL IN]
+Most influential feature(s): [FILL IN]
+What the confusion matrix shows: [FILL IN]
+
+
+LIMITATION
+The Titanic dataset is small and contains missing-value filtering and historical-specific patterns. Performance may not generalize to other passenger populations or real-world situations. Accuracy alone does not show all types of prediction errors, so the confusion matrix is also reviewed.
+
+
+SUBMISSION CHECKLIST
+[ ] Run all notebook cells and ensure outputs are visible.
+[ ] Complete the Results section above with the actual notebook outputs.
+[ ] Check the notebook and notes for any unfinished placeholders.
+[ ] Push the project folder to a public GitHub repository (or configure view access).
+[ ] Copy the GitHub repository URL.
+[ ] Submit the repository link on the InternCircle My Tasks page.
